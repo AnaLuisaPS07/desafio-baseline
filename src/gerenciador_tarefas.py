@@ -6,7 +6,8 @@ class GerenciadorTarefas:
 
     def adicionar_tarefa(self, titulo, descricao):
         tarefa = Tarefa(titulo, descricao)
-        self.tarefas.append(tarefa)
+        if tarefa not in self.tarefas: #evita duplicidade de tarefas
+           self.tarefas.append(tarefa)
 
     def listar_tarefas(self):
         print("\nLISTA DE TAREFAS")

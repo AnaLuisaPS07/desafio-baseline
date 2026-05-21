@@ -8,7 +8,8 @@ class Tarefa:
         self.concluida = True
 
     def exibir(self):
-        status = "Concluída" if self.concluida else "Pendente"
+        status = "Concluída" ## simplificação da exibição do status
+
 
         print("-" * 40)
         print(f"Título: {self.titulo}")
